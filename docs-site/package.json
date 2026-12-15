@@ -3,9 +3,12 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "docs:dev": "vitepress dev",
+    "docs:dev": "vitepress dev --host localhost",
     "docs:build": "vitepress build",
     "docs:preview": "vitepress preview"
+  },
+  "overrides": {
+    "vite": "^6.4.6"
   },
   "devDependencies": {
     "vitepress": "^1.6.3",
